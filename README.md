@@ -111,8 +111,11 @@ Also: Top Female Coders, AFE Amazon Future Engineer Bootcamp · 2nd Runner-up, 4
 </div>
 
 **Languages:** Python · Java · C · JavaScript
+
 **AI/ML:** RAG · LLMs · Azure OpenAI · Embeddings · ChromaDB · Semantic Search · AI Agents · NLP · Knowledge Graphs · Prompt Engineering
+
 **Backend:** Spring Boot · Spring Security · Spring Data JPA · REST APIs · FastAPI · Node.js · Express
+
 **Data & tools:** PostgreSQL · MySQL · MongoDB · Oracle · Docker · Git · Postman · Tableau
 
 ```text
